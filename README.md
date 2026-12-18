@@ -8,14 +8,14 @@ Repositori ini menggunakan struktur monorepo:
 
 ```
 Pendidikan-HRIS/
-├── frontend/  # Aplikasi web menggunakan Next.js (TypeScript)
+├── web/       # Aplikasi web menggunakan Next.js (TypeScript)
 └── mobile/    # Aplikasi mobile menggunakan Flutter (Dart)
 ```
 
-## Frontend (Next.js)
+## Web (Next.js)
 
 ```bash
-cd frontend
+cd web
 npm install
 npm run dev
 ```
@@ -48,7 +48,7 @@ flutter build apk # Build aplikasi Android
 
 ## Status Pengembangan
 
-- [x] Kerangka frontend Next.js
+- [x] Kerangka web Next.js
 - [x] Kerangka aplikasi Flutter
 - [ ] Modul HRIS (autentikasi, data pegawai, absensi, cuti, penggajian, dan lain-lain)
 - [ ] Integrasi database
