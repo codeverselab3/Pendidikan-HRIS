@@ -8,27 +8,26 @@ Repositori ini menggunakan struktur monorepo:
 
 ```
 Pendidikan-HRIS/
-├── backend/   # API server menggunakan NestJS (TypeScript)
+├── frontend/  # Aplikasi web menggunakan Next.js (TypeScript)
 └── mobile/    # Aplikasi mobile menggunakan Flutter (Dart)
 ```
 
-## Backend (NestJS)
+## Frontend (Next.js)
 
 ```bash
-cd backend
+cd frontend
 npm install
-npm run start:dev
+npm run dev
 ```
 
-Server berjalan di `http://localhost:3000` secara default.
+Aplikasi berjalan di `http://localhost:3000` secara default.
 
 Perintah lain yang tersedia:
 
 ```bash
-npm run build       # Build ke folder dist
-npm run start:prod  # Menjalankan hasil build
-npm run test        # Unit test
-npm run lint        # Lint dan perbaikan otomatis
+npm run build  # Build untuk produksi
+npm start      # Menjalankan hasil build
+npm run lint   # Memeriksa kode dengan ESLint
 ```
 
 ## Mobile (Flutter)
@@ -49,8 +48,8 @@ flutter build apk # Build aplikasi Android
 
 ## Status Pengembangan
 
-- [x] Kerangka backend NestJS
+- [x] Kerangka frontend Next.js
 - [x] Kerangka aplikasi Flutter
 - [ ] Modul HRIS (autentikasi, data pegawai, absensi, cuti, penggajian, dan lain-lain)
 - [ ] Integrasi database
-- [ ] Integrasi API backend dengan aplikasi mobile
+- [ ] Integrasi API dengan aplikasi mobile
